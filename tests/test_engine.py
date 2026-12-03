@@ -18,7 +18,7 @@ def _make_deal(
         category="Electronics",
         listed_price=listed_price,
         shipping_cost=shipping_cost,
-        tax_estimate=tax_estimate,
+        estimated_tax=tax_estimate,
         in_stock=in_stock,
         currency="USD",
     )
